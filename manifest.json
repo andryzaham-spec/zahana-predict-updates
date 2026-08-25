@@ -1,12 +1,12 @@
 {
   
-  "version": "4.3.3",
+  "version": "4.3.6",
   
-  "apkUrl": "https://github.com/andryzaham-spec/zahana-predict-updates/releases/download/v4.3.3/ZAHANA-Predict-v4.3.3-local-auth-debug.apk",
+  "apkUrl": "https://github.com/andryzaham-spec/zahana-predict-updates/releases/download/v4.3.6/ZAHANA-Predict-v4.3.6-no-secure-link-debug.apk",
   
-  "sha256": "7ed1e19b2fffb69323c9e497822ced4961afbd27fe0ae12d02406fe3ed038674",
+  "sha256": "3132b15e25141b6b70398a08775eeb1f7836d559b85fac6f422f7c19f4ab6355",
   
-  "notes": "Authentification locale téléphone, mot de passe et rôle administrateur"
+  "notes": "Lifecycle admin local: validation, refus, désactivation, suppression des comptes inactifs et protection du compte +261386419226"
   
 }
 
