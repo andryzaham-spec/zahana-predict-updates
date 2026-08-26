@@ -1,12 +1,12 @@
 {
   
-  "version": "4.3.6",
+  "version": "4.3.9",
   
-  "apkUrl": "https://github.com/andryzaham-spec/zahana-predict-updates/releases/download/v4.3.6/ZAHANA-Predict-v4.3.6-no-secure-link-debug.apk",
+  "apkUrl": "https://github.com/andryzaham-spec/zahana-predict-updates/releases/download/v4.3.9/ZAHANA-Predict-v4.3.9-voice-reliable-metrics-debug.apk",
   
-  "sha256": "3132b15e25141b6b70398a08775eeb1f7836d559b85fac6f422f7c19f4ab6355",
+  "sha256": "588944ad97a6f4d14bc3d3e40f62ce98eefa5d2324ebd946257eb45ce2a3b82c",
   
-  "notes": "Lifecycle admin local: validation, refus, désactivation, suppression des comptes inactifs et protection du compte +261386419226"
+  "notes": "Rappel vocal bloqué si la voix est désactivée, bouton Tester la voix, état du moteur TTS, file d’attente Android et métriques ±10 %/±20 % par horizon"
   
 }
 
